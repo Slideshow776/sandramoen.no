@@ -1,4 +1,12 @@
-{"game47": {
+{"game48": {
+    "id": 48,
+    "title": "Stargoat Atlantis",
+    "subtitle": "Et pinball spill basert på Stargate Atlantis",
+    "description": "Kort prosjekt i den ukelange game jam'en 'LibGDX Game Jam #39'.",
+    "image": "https://img.itch.zone/aW1nLzMzODExMzAyLnBuZw==/315x250%23c/AorsNV.png",
+    "link": "https://sandramoen.itch.io/libgdx-jam-39"
+  },
+  "game47": {
     "id": 47,
     "title": "We Remain",
     "subtitle": "En roguelike, dekk-bygger, autobattler.",
